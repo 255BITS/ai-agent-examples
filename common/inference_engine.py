@@ -92,13 +92,13 @@ class InferenceEngine:
         model = self.model_name
         client = anthropic.AsyncAnthropic()
 
+        # self.temperature is not sent: anthropic 1.0 and later no longer accept it.
         if not system:
             system = ""
         async with client.messages.stream(
             model=model,
             messages=messages,
             system=system,
-            temperature=self.temperature,
             max_tokens=self.max_tokens
         ) as stream:
             async for event in stream:
