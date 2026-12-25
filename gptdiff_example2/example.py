@@ -5,7 +5,7 @@ Welcome to the GPTDiff Example Project! This repository demonstrates how to use 
 
 In this example, the script (example.py) begins with a simple greeting function. The transformation goal is to rename the function "greet" to "welcome" and update its printed message from "Hello, world!" to "Welcome, world!". Running the script will showcase how GPTDiff processes a diff and safely applies changes to the code.
 
-Before running the example, ensure that the gptdiff package is installed in your environment. Simply execute the example script as follows:
+Before running the example, ensure that the patchling package (formerly gptdiff) is installed in your environment. Simply execute the example script as follows:
   
     ./example.py
 
@@ -13,7 +13,7 @@ Enjoy exploring the power of GPTDiff!
 
 ----- ./example.py -----
 #!/usr/bin/env python3
-from gptdiff import generate_diff, smartapply
+from patchling import generate_diff, smartapply
 
 def main():
     # Original codebase with a simple greeting function.
