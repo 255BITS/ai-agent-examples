@@ -1,4 +1,4 @@
-from gptdiff import generate_diff, smartapply
+from patchling import generate_diff, smartapply
 import os
 
 def load_codebase():

@@ -1,5 +1,5 @@
 import os
-from gptdiff import generate_diff, smartapply, build_environment
+from patchling import generate_diff, smartapply, build_environment
 
 # This example codebase is defined as a dictionary, simulating files.
 files = {

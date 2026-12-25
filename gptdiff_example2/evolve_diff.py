@@ -10,7 +10,7 @@ Usage:
   python evolve_diff.py
 
 # File: evolve_diff.py
-from gptdiff import generate_diff, smartapply
+from patchling import generate_diff, smartapply
 
 # Read current world state
 with open("world.py", "r") as f:
